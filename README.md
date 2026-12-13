@@ -123,3 +123,4 @@ Reports export to PDF, DOCX, and HTML, with an optional CSV dump of selected rec
 Msab Xry is a product of MSAB. Windows is a trademark of Microsoft Corporation. Device names and platform marks belong to their respective owners. Version behavior and supported models are documented in the official MSAB release notes.
 
 <!-- m:9774978fd0 -->
+
